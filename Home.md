@@ -233,7 +233,7 @@ Please consider reviewing the applications of:
     }
     
     }]);
-/* Firebase security rules to protect user data and feedback. 
+//Firebase security rules to protect user data and feedback. 
 {
   "rules": {
     "user":{
@@ -254,7 +254,6 @@ Please consider reviewing the applications of:
     
   }
 }
-*/
   </script>
   
   
